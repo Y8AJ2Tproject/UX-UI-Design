@@ -20,4 +20,8 @@ Open improvements: task state consistency, clearer priority options, completed-t
 | Calendar Add Task shortcut | Designer card-sort mismatch | Author walkthrough passed |
 | Disable empty Save and explicit restart | Error prevention and scripted demo clarity | Restart passed; disabled Save structurally configured |
 
-Remaining: cross-flow persistence, independent usability tests, Home completion shortcut, weekly Calendar view, working priority filter and broader accessibility checks. These are not claimed as implemented.
+Remaining: cross-flow persistence, broader usability tests, Home completion shortcut, weekly Calendar view, working priority filter and broader accessibility checks. These are not claimed as implemented.
+
+## Participant evaluation follow-up
+
+Author-reported results: 12/12 tasks successful across three participants; all three recognized priority within ten seconds. Creation was slowest (median 12 s). Retain the tested design; explore real-entry effort later. Small sample and scripted prototype constrain conclusions.
