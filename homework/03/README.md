@@ -24,3 +24,26 @@ Accessibility: written labels supplement icons and colors in UniPlan. Target WCA
 Three source screenshots were supplied in the project conversation; annotated image files are separate from this written analysis. 
 - [Original audit board](https://www.figma.com/board/m6fqG2Juae0zNMnxRiHDSQ/UniPlan---UX-Research-and-Documentation?node-id=13-51)
 - [Supplementary documentation](https://www.figma.com/board/m6fqG2Juae0zNMnxRiHDSQ/UniPlan---UX-Research-and-Documentation?node-id=23-99)
+
+## UniPlan palette contrast audit — 29 November 2026
+
+Method: WCAG 2.2 relative luminance contrast calculation from actual Figma color variables. Normal text threshold 4.5:1 (SC 1.4.3); essential non-text control boundaries 3:1 (SC 1.4.11). Values rounded for display; decisions based on unrounded ratios.
+
+| Pair | Original ratio | Revised ratio | Result |
+|---|---:|---:|---|
+| Primary text #172033 / #F5F7FB | 15.17 | 15.17 | Pass |
+| White / primary blue #3458A8 | 6.76 | 6.76 | Pass |
+| High #B91C1C / #FEE2E2 | 5.30 | 5.30 | Pass |
+| Medium #92400E / #FEF3C7 | 6.37 | 6.37 | Pass |
+| Low #166534 / #DCFCE7 | 6.49 | 6.49 | Pass |
+| Secondary text / #FFFFFF | 4.76 | 6.22 | Pass |
+| Secondary text / #F5F7FB | 4.44 | 5.80 | Corrected |
+| Secondary text / #E1E9F8 | 3.90 | 5.10 | Corrected |
+| Border / #FFFFFF | 1.49 | 3.61 | Corrected |
+| Border / #F5F7FB | 1.38 | 3.37 | Corrected |
+
+Implemented in Figma: secondary primitive #64748B → #526278; border primitive #CBD5E1 → #78889E. Existing aliases retained. 24 unbound prototype text layers bound to the corrected variable. Structural inspection reported no remaining unbound old text or border paints in its queried scope. The intermediate border #8493A8 was rejected because contrast against the app background was only 2.91:1. Severity: medium design-review estimate for readability/control discoverability, not a participant-reported defect.
+
+Limits: palette-pair analysis, not a full rendered-screen or WCAG compliance audit. Disabled states, opacity, focus, target sizes, keyboard/screen-reader behavior and post-change visual/runtime testing remain to be verified. Decorative borders do not necessarily require 3:1. Participant tests preceded these corrections.
+
+References: [WCAG 2.2 SC 1.4.3](https://www.w3.org/TR/WCAG22/#contrast-minimum), [SC 1.4.11](https://www.w3.org/TR/WCAG22/#non-text-contrast).
