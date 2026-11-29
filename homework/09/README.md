@@ -1,6 +1,6 @@
 # HW09 — Iteration and validation
 
-Design decisions: text plus color for priorities; three primary navigation destinations; save/completion feedback; shared components and semantic tokens. Design system contains reusable cards, buttons, fields, navigation and color/radius variables. Trade-off: simple manual entry versus automatic synchronization. Developer handoff: task fields id, title, dueDate, priority, notes, completed; validate required fields; persist state and synchronize views. Formative iteration is documented below; independent participant validation remains pending.
+Design decisions: text plus color for priorities; three primary navigation destinations; save/completion feedback; shared components and semantic tokens. Design system contains reusable cards, buttons, fields, navigation and color/radius variables. Trade-off: simple manual entry versus automatic synchronization. Developer handoff: task fields id, title, dueDate, priority, notes, completed; validate required fields; persist state and synchronize views. Formative iteration is documented below; small-sample participant results are now recorded.
 
 ## Design artifact
 [Open in Figma](https://www.figma.com/design/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=30-308)
@@ -17,7 +17,7 @@ Design decisions: text plus color for priorities; three primary navigation desti
 | Empty form Save advanced the demo | Disable empty Save | Error prevention review | Structurally configured; separate user check not recorded |
 | Scripted reset was unclear | Explicit Restart Demo button | State consistency review | Author walkthrough passed |
 
-The revised ten-screen prototype passed 8/8 guided functional checks reported by the project author. This is not independent participant validation. Card-sort agreement was 7/10 for one designer. No measured timings, ease ratings or independent success rates are available.
+The revised ten-screen prototype passed 8/8 guided functional checks reported by the project author. This is not independent participant validation. Card-sort agreement was 7/10 for one designer. Subsequent author-reported participant evaluation: 12/12 successes across three participants, 3/3 identified priority within 10 s. Creation median 12 s. Numerical ease ratings and error counts were not supplied. Retain tested design; investigate real entry friction later.
 
 Deferred: Home completed-task shortcut, weekly Calendar view, live priority filter, persistent cross-flow state and accessibility verification. Retain the three navigation categories and avoid scope expansion before submission.
 
