@@ -26,3 +26,9 @@ Deferred: Home completed-task shortcut, weekly Calendar view, live priority filt
 ## Accessibility iteration
 
 Palette audit found secondary text at 4.44:1 on app background and essential border color at 1.49:1 on white. Changed shared secondary text to #526278 (5.80:1 on app background), border to #78889E (3.61:1 on white; 3.37:1 on app background), and bound 24 formerly unbound text layers. Existing prototype interaction structure retained. These are calculated palette ratios, not full accessibility certification; visual/runtime recheck pending. See [HW03 audit](https://github.com/Y8AJ2Tproject/UX-UI-Design/blob/main/homework/03/README.md).
+
+## Component variants — 29 November 2026
+Organized the existing task-card and bottom-navigation main components into two Figma component sets, retaining all seven original component IDs. Task card has Priority=High, Medium, Low, Done; navigation has Active=Home, Calendar, Tasks. Each variant is positioned separately in the set. Primary button and form field remain standalone components. This organizes existing visual states, rather than implementing new runtime behavior. Post-change prototype interaction and visual verification remain pending.
+
+- [Task card variants](https://www.figma.com/design/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=56-349)
+- [Navigation variants](https://www.figma.com/design/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=56-350)
