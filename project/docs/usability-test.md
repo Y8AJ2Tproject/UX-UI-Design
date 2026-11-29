@@ -46,3 +46,6 @@ Feedback (paraphrased): P01 found it easy and noted performance may depend on fo
 Findings: task creation took longest (median 12 s), a low-priority efficiency opportunity rather than an observed failure. No blocking difficulty was reported. Retain the current design; investigate real typing effort and independent card sorting later.
 
 Limitations: small convenience sample; scripted example interactions, not real data entry; error counts, numerical ease ratings, consent procedure and test conditions were not supplied. Outcomes and times are author-reported. Do not generalize to all students or infer accessibility compliance.
+
+## Author confirmation — 29 November 2026
+The author confirms the three usability participants were university students, completed the tasks without guidance, and were told the application rather than the participants was being tested. Thus all 12 reported outcomes were unassisted and 3/3 met the ten-second priority criterion in this small sample. This is retrospective author testimony; original detailed observation notes, verbatim quotes, error counts, ease ratings and exact briefing wording remain unavailable. Consent to anonymized notes was explicitly confirmed for the research participants; separate usability-test consent was not explicitly confirmed.
