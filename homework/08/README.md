@@ -33,7 +33,7 @@ Source: project author supplied anonymized results for three participants using 
 | T3 Complete UX/UI Project | 6 | 7 | 7 | 6.67 | 7 | 3/3 |
 | T4 Find 30 Nov deadline | 5 | 5 | 4 | 4.67 | 5 | 3/3 |
 
-Overall: 12/12 successful; mean 6.67 s. Priority target: 3/3 (100%) within 10 s, meeting the 80% target in this sample.
+Overall: 12/12 successful; mean 6.67 s. Priority target: 3/3 (100%) within 10 s, meeting the timing portion of the 80% target in this sample; assistance was not recorded.
 
 Feedback (paraphrased): P01 found it easy and noted performance may depend on focus; P02 described smooth navigation; P03 liked the appearance and comfortable interface.
 
@@ -43,3 +43,32 @@ Limitations: small convenience sample; scripted example interactions, not real d
 
 ## Reusable typography — 29 November 2026
 Created 16 local Figma text styles matching existing Inter Regular and Bold formatting: display 34; title 28; headings 26, 22, 20, 18; body 16, 15, 14 (Regular and Bold); captions 13 and labels 12 (Regular and Bold). Applied matching styles to 133 non-instance text layers across prototype screens, responsive examples and component sources; instance descendants were not directly modified. Existing automatic line height and zero letter spacing retained. Post-change visual/runtime verification pending.
+
+## Official HW08 compliance supplement — 29 November 2026
+Source: Chapter 8 homework and lessons on findings, severity and mini UI guideline.
+
+### Test plan (retrospective clarification)
+Learning goals: determine whether students can identify urgent assignments quickly and create, complete and locate deadlines. Target participants: university students managing several courses; actual recruitment details not supplied. Neutral task scenarios: T1 decide which assignment needs attention first; T2 record Networking lab due 4 Dec, Medium; T3 you finished UX/UI Project, update its status and locate it; T4 tell me what is due 30 November. Success: correct assignment name, saved four-task state, completed item and correct date-specific task respectively. Planned measures: outcome, time, assistance, errors and ease. Only outcomes and timings were supplied. See actual anonymized results above.
+
+### Proposed verbal briefing (not historical evidence)
+We are evaluating the interface, not you. Participation is voluntary; you may stop at any time. With your permission I will record anonymized outcomes, timings and comments for this course project. No audio or video recording without separate permission. You can decline or ask for your notes to be removed before submission. Do you agree to participate and allow anonymized notes to be used?
+Original consent and briefing are not documented. The text above is a proposed template, not a claim it was used.
+
+### Findings ranked by severity
+| Finding / task | Evidence | Consequence | Assumed cause | Severity | Improvement direction |
+|---|---|---|---|---|---|
+| T2 creation longest | 11/13/12 s; 3/3 succeeded | Relative time cost | Multiple form steps, unconfirmed | 1 provisional efficiency opportunity, not established defect | Test real typing and effort before optimizing |
+| T1 priority recognition | 3/4/3 s; 3/3 correct | Quick recognition | Written cues may help; no comparison | 0 positive observation | Retain priority text |
+| T3/T4 completion and date lookup | 6/7/7 and 5/5/4 s; all succeeded | Successful scripted flows | Clear feedback/navigation may help | 0 positive observation | Preserve feedback and date visibility |
+
+No critical or serious participant failure was reported. Feedback is paraphrased above; no verbatim quotes or direct behavior notes supplied. Separate evidence: HW05 card-sort disagreement (10/30) suggests discoverability risk; HW03 palette audit identified contrast failures, subsequently corrected. Prioritize verifying contrast correction for legibility, preserve Calendar Add Task shortcut, then investigate real task-entry effort. No post-change participant retest documented.
+
+### Mini UI guideline
+[Figma guideline](https://www.figma.com/design/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=30-308) and [FigJam evidence](https://www.figma.com/board/m6fqG2Juae0zNMnxRiHDSQ/UniPlan---UX-Research-and-Documentation?node-id=17-99).
+- Existing primitive and semantic color collections; corrected secondary #526278 and border #78889E. Normal text >=4.5:1; informative boundaries >=3:1. Secondary on background 5.80:1, on white 6.22:1; border on white 3.61:1, on background 3.37:1. See HW03 for full palette calculation. Not a full accessibility certification.
+- 16 Inter text styles; automatic line heights retained, implementation body line-height target 1.4–1.6. 
+- Created numeric spacing/4, /8, /12, /16, /20, /24, /32, /52 in existing semantic collection. Verified 15 matching padding/gap bindings across Home content, header, summary and compact content, preserving original numeric values. Other frames not comprehensively bound.
+- Button: one primary action per screen, consequence named, default/focus/pressed/disabled/loading states specified; aim for 44×44 px targets. Input: persistent above-field label, default/focus/filled/error/disabled states; text error and preserve input. Icons: consistent set and stroke, label ambiguous actions, accessible names in implementation. State rules are specifications, not proof of all variants or runtime behavior.
+- Dark mode written proposal: background #172033, surface #243247, text #FFFFFF, secondary #CBD5E1, primary action #AFC6FF with dark text #172033. Recheck status colors, focus and borders before implementation. Mode availability not confirmed; no actual dark mode or tested switch claimed. Course permits written description if modes unavailable.
+
+Updated guideline swatches and research board structurally verified; visual verification and instructor access remain pending.
