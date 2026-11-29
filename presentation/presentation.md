@@ -1,4 +1,4 @@
-# UniPlan — Students need one clear place to prioritize deadlines
+# UniPlan — One place for deadlines
 
 Academic deadlines arrive through multiple channels.
 
@@ -10,31 +10,27 @@ UX/UI Design • University of Pécs
 
 ---
 
-# Three student reports informed the dashboard
+# Research shaped the dashboard
 
 | Reported experience | Design response |
 |---|---|
-| P01: scattered Teams/email deadlines | Central overview |
-| P02: overlooked phone notes | Weekly summary |
-| P03: unclear urgency in calendars | Written priority labels |
+| P01: scattered messages | Central overview |
+| P02: overlooked notes | Weekly summary |
+| P03: unclear urgency | Written priority labels |
 
 Busy Student journey: receive → record → review → prioritize.
 
-Evidence: author-confirmed paraphrases, not verbatim quotes. Manual-entry willingness remains untested.
+Reported summaries; manual-entry willingness untested.
 
 ---
 
-# A focused scope keeps the next task visible
+# Keep the next task visible
 
-![Actual Home screenshot](https://raw.githubusercontent.com/Y8AJ2Tproject/UX-UI-Design/main/presentation/01-01/assets/home.svg)
-
-Home: weekly count and upcoming priorities. Calendar: date lookup. Tasks: active/completed lists.
-
-Decision: prioritize dashboard, entry, written priority and completion over automatic integrations.
+![Dashboard and scope](https://raw.githubusercontent.com/Y8AJ2Tproject/UX-UI-Design/main/presentation/01-01/assets/scope-wide.svg)
 
 ---
 
-# One short flow shows how a deadline is recorded
+# Demo — Record a deadline
 
 [Launch the prototype](https://www.figma.com/proto/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=20-75&starting-point-node-id=20%3A75)
 
@@ -46,30 +42,29 @@ Scripted Figma states; not a live database.
 
 ---
 
-# Three students met the priority-recognition target
+# All three met the priority target
 
-| Measure | Earlier designer check | Participant test |
+| Measure | Designer | Students (n=3) |
 |---|---|---|
-| Priority within 10 seconds (≥80%) | Not measured | 3/3 (100%) |
-| Task success | 8/8 guided checks | 12/12 unassisted tasks |
-| Creation median | Not measured | 12 seconds |
+| Within 10s (≥80%) | Not timed | 3/3 (100%) |
+| Task success | 8/8 guided | 12/12 unassisted |
 
-Three students; author-confirmed outcomes; no matched before/after participant test.
+Creation median: 12s. No matched before/after test.
 
 ---
 
-# Iteration corrected state inconsistencies and contrast
+# Iteration improved consistency
 
-| Evidence | Change | Check |
-|---|---|---|
-| Calendar entry expectation | Calendar Add Task shortcut | Author walkthrough passed |
-| Premature completed item | Initial empty list | Author walkthrough passed |
-| Secondary text contrast | 4.44 → 5.80:1 | ≥4.5:1 |
-| Control border on white | 1.49 → 3.61:1 | ≥3:1 |
+- Calendar: Add Task shortcut
+- Completed: correct initial empty state
+- Both passed the designer walkthrough.
 
-Four component sets, 13 variants; annotated Add Task handoff.
+**Contrast checks (before → after)**
 
-Palette calculations, not full accessibility certification.
+- Text: 4.44 → 5.80:1 (target 4.5)
+- Border: 1.49 → 3.61:1 (target 3)
+
+Palette checks only; not full accessibility certification.
 
 ---
 
@@ -91,10 +86,6 @@ Next: neutral findability and actual-entry tasks; measure errors, time and assis
 
 ---
 
-# Backup — add a deadline without a live connection
+# Backup — Add a deadline
 
-| 1. Home | 2. Add task | 3. Example filled | 4. Saved |
-|---|---|---|---|
-| ![Home](https://raw.githubusercontent.com/Y8AJ2Tproject/UX-UI-Design/main/presentation/01-01/assets/home.svg) | ![Add task](https://raw.githubusercontent.com/Y8AJ2Tproject/UX-UI-Design/main/presentation/01-01/assets/add.svg) | ![Filled form](https://raw.githubusercontent.com/Y8AJ2Tproject/UX-UI-Design/main/presentation/01-01/assets/filled.svg) | ![Saved dashboard](https://raw.githubusercontent.com/Y8AJ2Tproject/UX-UI-Design/main/presentation/01-01/assets/saved.svg) |
-
-Actual Figma screenshots captured from the four prototype frames. Highlight: Save leads to four tasks; original three remain.
+![Four actual prototype screenshots](https://raw.githubusercontent.com/Y8AJ2Tproject/UX-UI-Design/main/presentation/01-01/assets/backup-wide.svg)
