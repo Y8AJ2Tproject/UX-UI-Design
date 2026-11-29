@@ -1,3 +1,8 @@
+---
+week: 7
+neptun: Y8AJ2T
+---
+
 # HW07 — Interaction and prototype
 
 Ten high-fidelity screens with predefined example states. Main demonstrations: add Networking lab; complete UX/UI Project; navigate Calendar and Tasks. Thirty-five interactions were previously verified as configured. This is not a database-backed app: data entry and navigation states are simulated, and persistent state is not implemented. The revised saved state preserves all four tasks, the initial Completed screen is empty, blank Save is disabled, Calendar has an Add Task shortcut, and a Restart Demo action makes the scripted reset explicit. Cross-flow persistence remains unimplemented.
