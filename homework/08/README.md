@@ -1,3 +1,8 @@
+---
+week: 8
+neptun: Y8AJ2T
+---
+
 # HW08 — Usability testing
 
 Evaluation goal: measure task success and priority recognition. Proposed test: 3–5 students, neutral instructions, four tasks: identify highest priority within ten seconds; add Networking lab due 4 Dec; complete UX/UI Project; find deadline for 30 Nov. Record outcome, time, errors, help and ease rating. Designer reports smooth walkthrough and visible information; participant timings are reported below. Potential issues: priority selection, completed-task discoverability and calendar indicators. These require validation. UI guideline: contrast, labels, target size, consistent feedback and focus.
