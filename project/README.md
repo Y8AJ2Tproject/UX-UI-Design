@@ -37,7 +37,7 @@ Retrospective course-week milestone index, not a claim that each artifact was co
 
 [UniPlan — UX/UI Design Kanban board](https://github.com/users/Y8AJ2Tproject/projects/1/views/1)
 
-Board created with Todo, In Progress and Done columns (author screenshot, 30 November 2026). Task population and instructor access remain pending.
+Board created with Todo, In Progress and Done columns (author screenshot, 30 November 2026). Screenshot verification: 10 Done, 2 In Progress, 2 Todo (14 linked issues). Author reports completing visibility setup on 30 November 2026; independent instructor-access verification and actual submission remain pending.
 
 ## Additional documents
 - [Functional specification](docs/functional-specification.md)
