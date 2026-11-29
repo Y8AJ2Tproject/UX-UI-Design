@@ -40,3 +40,6 @@ Feedback (paraphrased): P01 found it easy and noted performance may depend on fo
 Findings: task creation took longest (median 12 s), a low-priority efficiency opportunity rather than an observed failure. No blocking difficulty was reported. Retain the current design; investigate real typing effort and independent card sorting later.
 
 Limitations: small convenience sample; scripted example interactions, not real data entry; error counts, numerical ease ratings, consent procedure and test conditions were not supplied. Outcomes and times are author-reported. Do not generalize to all students or infer accessibility compliance.
+
+## Reusable typography — 29 November 2026
+Created 16 local Figma text styles matching existing Inter Regular and Bold formatting: display 34; title 28; headings 26, 22, 20, 18; body 16, 15, 14 (Regular and Bold); captions 13 and labels 12 (Regular and Bold). Applied matching styles to 133 non-instance text layers across prototype screens, responsive examples and component sources; instance descendants were not directly modified. Existing automatic line height and zero letter spacing retained. Post-change visual/runtime verification pending.
