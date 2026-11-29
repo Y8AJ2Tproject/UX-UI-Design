@@ -35,7 +35,9 @@ Retrospective course-week milestone index, not a claim that each artifact was co
 
 ## GitHub Projects
 
-A live Todo → In progress → Done board is required by the course. Board creation and instructor access are pending; the timeline above is not a substitute for the board.
+[UniPlan — UX/UI Design Kanban board](https://github.com/users/Y8AJ2Tproject/projects/1/views/1)
+
+Board created with Todo, In Progress and Done columns (author screenshot, 30 November 2026). Task population and instructor access remain pending.
 
 ## Additional documents
 - [Functional specification](docs/functional-specification.md)
