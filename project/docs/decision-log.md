@@ -4,9 +4,20 @@
 |---|---|---|
 | Central dashboard | Reduce scattered planning | Design hypothesis and research scenarios |
 | Text and color priority | Communicate urgency without color alone | Design review |
-| Three navigation tabs | Reduce navigation complexity | Design rationale; card sorting pending |
+| Three navigation tabs | Reduce navigation complexity | Designer card sort: 7/10 category matches; independent validation pending |
 | Quick manual entry | Avoid integration complexity | Scope decision; willingness remains unvalidated |
 | Save feedback | Communicate system status | Design review |
 | Reusable components and variables | Consistent UI and easier handoff | Figma design system |
 
 Open improvements: task state consistency, clearer priority options, completed-task discoverability, date indicators. Validate with participants before making outcome claims.
+
+## 29 November 2026 — implemented prototype corrections
+
+| Change | Evidence | Verification |
+|---|---|---|
+| Preserve original tasks after saving | State consistency inspection | Author walkthrough passed |
+| Initial empty Completed screen | Premature completion state identified | Author walkthrough passed |
+| Calendar Add Task shortcut | Designer card-sort mismatch | Author walkthrough passed |
+| Disable empty Save and explicit restart | Error prevention and scripted demo clarity | Restart passed; disabled Save structurally configured |
+
+Remaining: cross-flow persistence, independent usability tests, Home completion shortcut, weekly Calendar view, working priority filter and broader accessibility checks. These are not claimed as implemented.
