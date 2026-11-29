@@ -4,9 +4,11 @@
 
 **Solution:** A mobile-first deadline manager with a dashboard, manual task entry, priority indicators, calendar and active/completed lists.
 
-**Process:** Problem framing → research scenarios → usability audit → scope and prioritization → information architecture → wireframes → prototype → test protocol → design system → presentation.
+**Process:** Problem framing → author-confirmed research summaries → usability audit → scope and prioritization → information architecture → wireframes → prototype → formative walkthrough and iteration → design system → presentation.
 
-**Target:** 80% identify highest priority within ten seconds. Designer walkthrough reported positive clarity; participant metrics remain unverified.
+**Target:** 80% identify highest priority within ten seconds. Designer card sort: 7/10 matches. Revised ten-screen prototype: 8/8 guided author checks passed. Independent participant metrics and the target remain untested.
+
+**Implemented improvements:** preserve all four tasks after saving, initial empty Completed view, Calendar Add Task shortcut, disabled blank Save and explicit restart.
 
 **Limitations:** The Figma prototype uses predefined states; it is not a deployed application.
 
