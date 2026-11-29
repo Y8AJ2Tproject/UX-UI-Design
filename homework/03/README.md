@@ -1,3 +1,8 @@
+---
+week: 3
+neptun: Y8AJ2T
+---
+
 # HW03 — Usability and accessibility
 
 ## Competitor walkthrough — Microsoft To Do
