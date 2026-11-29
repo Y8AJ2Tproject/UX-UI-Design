@@ -47,3 +47,14 @@ Author-reported placements from three independent participants; no qualitative f
 | Select a date | Calendar | Calendar | Calendar | Calendar |
 
 Agreement with proposed primary category: P01 4/10, P02 3/10, P03 3/10; overall 10/30 (33.3%), below the 80% target. Seven of ten features had unanimous participant choices. Three unanimous choices matched the proposal (month view, selected-date deadlines, select a date). The designer pilot (70%) is separate. Retain three navigation tabs but provide cross-category access: Calendar Add Task already implemented; retain Home active preview, consider Calendar completion history and weekly view, Home priority filters, and clearer upcoming/urgent access in Tasks. Proposed enhancements are not claimed as implemented or validated. No post-change independent retest recorded.
+
+## Official HW09 iteration decisions — 29 November 2026
+| Evidence | Hypothesis | Implemented change | Rejected alternative / trade-off | Expected effect | Verification / open question |
+|---|---|---|---|---|---|
+| Designer card sort placed creation in Calendar; later 3/3 independent participants agreed | A shortcut reduces search | Calendar Add Task shortcut | Move creation exclusively to Calendar; would remove Home route | Easier discovery | Author walkthrough passed; independent findability retest pending |
+| Initial Completed list misleadingly contained an item | Empty state clarifies status | Initial empty Completed list | Retain sample item; conflicts with initial active list | Accurate initial status | Author walkthrough passed; persistent state unimplemented |
+| Secondary text 4.44:1 on app background; informative border 1.49:1 on white | Darker shared tokens improve legibility | Secondary #526278, border #78889E | Individually recolor layers; maintenance inconsistency | Meet 4.5:1 text and 3:1 border targets | 5.80:1 and 3.61:1 respectively; calculated palette ratios, not runtime accessibility certification |
+
+Evidence includes inspection and card sorting preceding the HW08 test, rather than claiming all changes were caused by HW08 findings. Three university students later completed 12/12 tasks without guidance, with 3/3 identifying priority within 10 seconds (author confirmation). Small sample, scripted data entry; no post-contrast participant retest. Next: neutral real-entry and cross-category findability tasks; record first clicks, time, errors and help.
+
+See [HW09 component variants and developer handoff](../../homework/09/README.md).
