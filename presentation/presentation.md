@@ -79,7 +79,9 @@ The prototype uses predefined interaction states rather than a live database.
 - Evaluation tasks cover priority, creation, completion and calendar navigation.
 - Designer card sort: 7/10 category matches (one author).
 - Revised prototype: 8/8 guided author checks passed.
-- Independent participant metrics and 80% target remain untested.
+- Three participants: 12/12 successful tasks (author-reported).
+- 3/3 recognized priority in 3–4 seconds; 80% target met in sample.
+- Task creation took longest (median 12 seconds).
 
 **Implemented:** preserve four tasks after Save; empty initial Completed view; Calendar Add Task shortcut; disabled blank Save; explicit restart.
 
@@ -102,6 +104,6 @@ UniPlan demonstrates a focused approach to student deadline management.
 
 **What we learned:** visual simplicity must be supported by clear navigation and feedback.
 
-**Next steps:** independent student testing, priority filters, accessibility verification and persistent task data.
+**Next steps:** broader student testing, priority filters, accessibility verification and persistent task data.
 
 Thank you — questions?
