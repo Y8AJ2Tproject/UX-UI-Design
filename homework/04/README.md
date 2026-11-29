@@ -1,3 +1,8 @@
+---
+week: 4
+neptun: Y8AJ2T
+---
+
 # HW04 — Project kickoff and problem exploration
 
 Stakeholders: students, lecturers and university IT. How might we centralize deadlines, clarify urgency and minimize task-entry effort? Prioritize dashboard, quick entry, priority labels and completion as must-have; calendar and filters as should-have; reminders and categories as could-have. User story: as a student, I want a single deadline overview so I can avoid missed submissions. Scope excludes university integrations.
