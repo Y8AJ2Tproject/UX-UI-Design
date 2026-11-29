@@ -47,3 +47,28 @@ Implemented in Figma: secondary primitive #64748B → #526278; border primitive 
 Limits: palette-pair analysis, not a full rendered-screen or WCAG compliance audit. Disabled states, opacity, focus, target sizes, keyboard/screen-reader behavior and post-change visual/runtime testing remain to be verified. Decorative borders do not necessarily require 3:1. Participant tests preceded these corrections.
 
 References: [WCAG 2.2 SC 1.4.3](https://www.w3.org/TR/WCAG22/#contrast-minimum), [SC 1.4.11](https://www.w3.org/TR/WCAG22/#non-text-contrast).
+
+## Official HW03 compliance supplement — 29 November 2026
+Source: Chapter 3 homework (3.6.pdf, pp. 1–2). Examined task: a university student reviews academic deadlines, identifies urgent work and adds a new deadline in Microsoft To Do web. Evidence: three annotated screenshots S1–S3 and author-reported walkthrough.
+
+| Finding and screenshot | Principle | Possible user consequence | Improvement direction |
+|---|---|---|---|
+| F1 S1 #1 / S3 #3: star importance control, no visible caption in detail | Recognition; accessibility (WCAG 3.3.2 / 4.1.2 relevant) | Unfamiliar symbol may obscure importance | Written priority labels and accessible name |
+| F2 S1 #2: nearest date last in captured order | Visibility / recognition | Urgent deadline may be overlooked | Useful default ordering and explicit sorting |
+| F3 S2 #1: date action icon without visible caption before menu opens | Recognition; accessibility (WCAG 3.3.2 / 4.1.2 relevant) | Date entry may be difficult to discover | Explicit date label and accessible name |
+| F4 S3 #1: list opens details; author reports Grid permits inline editing | Consistency | Different interactions may confuse | Predictable task navigation |
+| F5 S3 #2: numerous secondary actions | Minimalist design | Essential fields compete for attention | Prioritize title, date, priority and completion |
+| F6 S1 vs S3: numeric vs relative/day date formatting | Consistency / real-world match | Extra interpretation when comparing dates | Consistent unambiguous dates |
+
+Manual visual screenshot review identifies two icon-only discoverability risks. Contextual heading/menu cues exist; neither finding proves a WCAG violation. Accessible names, tooltip behavior, focus and keyboard operation cannot be confirmed from screenshots. Live manual accessibility check remains pending. No deceptive pattern established.
+
+### State inventory
+Normal: observed. Loading, empty and error: not captured. Success: Networking Lab appears in S3; separate success feedback not evidenced. Disabled: muted blank Add in S1 and active appearance after input in S2; actual disabled behavior untested. Missing evidence does not establish missing functionality.
+
+### Persona update and prevention
+The Busy Student may have trouble recognizing unfamiliar icon-only actions and comparing inconsistent dates. This is an audit-derived risk, not new interview evidence.
+- R1: overlooked urgency — written priority labels, visible dates and useful ordering; later 3/3 participants recognized priority within ten seconds.
+- R2: undiscoverable deadline entry — explicit date label, validation, accessible names and keyboard access specified; runtime accessibility not verified.
+- R3: weak contrast or unclear focus — palette contrast corrections above, visible focus specification and manual keyboard verification needed.
+
+[Consolidated FigJam audit](https://www.figma.com/board/m6fqG2Juae0zNMnxRiHDSQ/UniPlan---UX-Research-and-Documentation?node-id=13-51)
