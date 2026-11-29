@@ -6,7 +6,7 @@
 
 **Process:** Problem framing → author-confirmed research summaries → usability audit → scope and prioritization → information architecture → wireframes → prototype → formative walkthrough and iteration → design system → presentation.
 
-**Target:** 80% identify highest priority within ten seconds. Designer card sort: 7/10 matches. Revised ten-screen prototype: 8/8 guided author checks passed. Independent participant metrics and the target remain untested.
+**Target:** 80% identify highest priority within ten seconds. Designer card sort: 7/10 matches. Revised ten-screen prototype: 8/8 guided author checks passed. Author-reported participant tests: 12/12 successes; 3/3 identified priority within 10 seconds, meeting the target in this small sample.
 
 **Implemented improvements:** preserve all four tasks after saving, initial empty Completed view, Calendar Add Task shortcut, disabled blank Save and explicit restart.
 
