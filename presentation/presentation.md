@@ -1,110 +1,100 @@
-# UniPlan
-## Student Deadline Manager
+# UniPlan — Students need one clear place to prioritize deadlines
 
-One place. Clear priorities.
+Academic deadlines arrive through multiple channels.
+
+- Target: university students managing several courses
+- Pain: scattered information, overlooked notes, unclear urgency
+- Goal: identify the highest-priority assignment within 10 seconds (80% target)
 
 UX/UI Design • University of Pécs
 
 ---
 
-# 01 — Problem definition
+# Three student reports informed the dashboard
 
-- Academic deadlines arrive through Teams, email, lectures and university systems.
-- Students must manually organize scattered information.
-- Important tasks can be overlooked.
+| Reported experience | Design response |
+|---|---|
+| P01: scattered Teams/email deadlines | Central overview |
+| P02: overlooked phone notes | Weekly summary |
+| P03: unclear urgency in calendars | Written priority labels |
 
-**Goal:** Make upcoming academic work easier to find and prioritize.
+Busy Student journey: receive → record → review → prioritize.
 
----
-
-# 02 — User research
-
-**Target user:** Busy university students.
-
-Research questions:
-- Where do students receive and record deadlines?
-- What makes urgent work difficult to identify?
-- How much effort is acceptable when adding a task?
-
-Author-confirmed qualitative summaries: scattered deadlines, forgotten notes, unclear urgency.
-
-Design response: central overview, clear priorities, quick entry. Manual-entry willingness remains untested.
-
-[Research board and user journey](https://www.figma.com/board/m6fqG2Juae0zNMnxRiHDSQ/UniPlan---UX-Research-and-Documentation)
+Evidence: author-confirmed paraphrases, not verbatim quotes. Manual-entry willingness remains untested.
 
 ---
 
-# 03 — Scope and information architecture
+# A focused scope keeps the next task visible
 
-| Home | Calendar | Tasks |
-| --- | --- | --- |
-| Weekly overview | Month view | Active tasks |
-| Urgent deadlines | Selected day | Completed tasks |
-| Add task | Date-specific tasks and Add task | Priority filter (concept) |
+![Actual Home screenshot](https://raw.githubusercontent.com/Y8AJ2Tproject/UX-UI-Design/main/presentation/01-01/assets/home.svg)
 
-**Main flow:** Home → Add task → Enter details → Save → View task.
+Home: weekly count and upcoming priorities. Calendar: date lookup. Tasks: active/completed lists.
 
-Manual entry is in scope; automatic university integrations are not.
+Decision: prioritize dashboard, entry, written priority and completion over automatic integrations.
 
 ---
 
-# 04 — Design evolution
+# One short flow shows how a deadline is recorded
 
-| Low-fidelity | High-fidelity |
-| --- | --- |
-| Six grayscale wireframes | Ten interactive screen states |
-| Layout and hierarchy | Color, typography and feedback |
-| Navigation structure | Reusable UI components |
+[Launch the prototype](https://www.figma.com/proto/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=20-75&starting-point-node-id=20%3A75)
 
-[Open wireframes](https://www.figma.com/design/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=18-2) · [Open high-fidelity design](https://www.figma.com/design/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=20-74)
+Identify UX/UI Project as highest priority, then add the predefined Networking lab example and verify the saved dashboard.
 
----
+Demo target: 90 seconds maximum. Backup screenshots in appendix.
 
-# 05 — Live prototype demonstration
-
-1. Identify the highest-priority deadline.
-2. Add the example Networking lab task.
-3. Restart Demo, then open UX/UI Project and mark it completed.
-4. Restart the prototype, then open Calendar and its Add Task shortcut.
-
-**[Launch UniPlan prototype](https://www.figma.com/proto/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=20-75&starting-point-node-id=20%3A75)**
-
-The prototype uses predefined interaction states rather than a live database.
+Scripted Figma states; not a live database.
 
 ---
 
-# 06 — Usability and iteration
+# Three students met the priority-recognition target
 
-- Target: at least 80% identify the highest priority within 10 seconds.
-- Evaluation tasks cover priority, creation, completion and calendar navigation.
-- Independent card sort: 10/30 category matches (3 participants); 80% target not met.
-- 7/10 features had unanimous choices; retain tabs, improve cross-category access.
-- Revised prototype: 8/8 guided author checks passed.
-- Three participants: 12/12 successful tasks (author-reported).
-- 3/3 recognized priority in 3–4 seconds; 80% target met in sample.
-- Task creation took longest (median 12 seconds).
+| Measure | Earlier designer check | Participant test |
+|---|---|---|
+| Priority within 10 seconds (≥80%) | Not measured | 3/3 (100%) |
+| Task success | 8/8 guided checks | 12/12 unassisted tasks |
+| Creation median | Not measured | 12 seconds |
 
-**Implemented:** preserve four tasks after Save; empty initial Completed view; Calendar Add Task shortcut; disabled blank Save; explicit restart.
+Three students; author-confirmed outcomes; no matched before/after participant test.
 
 ---
 
-# 07 — Mini design system
+# Iteration corrected state inconsistencies and contrast
 
-- Inter typography: 16 reusable text styles; responsive 320/393/768 px examples.
-- Written priority labels supported by color.
-- Two component sets with seven variants; reusable buttons and fields.
-- Semantic design variables and developer handoff.
+| Evidence | Change | Check |
+|---|---|---|
+| Calendar entry expectation | Calendar Add Task shortcut | Author walkthrough passed |
+| Premature completed item | Initial empty list | Author walkthrough passed |
+| Secondary text contrast | 4.44 → 5.80:1 | ≥4.5:1 |
+| Control border on white | 1.49 → 3.61:1 | ≥3:1 |
 
-[Explore the design system](https://www.figma.com/design/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=30-308)
+Four component sets, 13 variants; annotated Add Task handoff.
+
+Palette calculations, not full accessibility certification.
 
 ---
 
-# 08 — Conclusion
+# Navigation still needs validation
 
-UniPlan demonstrates a focused approach to student deadline management.
+Independent card sort: 10/30 category matches (33.3%); 80% target not met.
 
-**What we learned:** visual simplicity must be supported by clear navigation and feedback.
+Strongest evidence: 3/3 students identified priority in 3–4 seconds without guidance.
 
-**Next steps:** broader student testing, priority filters, accessibility verification and persistent task data.
+Limitations: small sample, scripted input, no persistence or matched retest.
 
-Thank you — questions?
+Next: neutral findability and actual-entry tasks; measure errors, time and assistance.
+
+---
+
+# Thank you — questions?
+
+[Final prototype](https://www.figma.com/proto/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=20-75&starting-point-node-id=20%3A75) · [Research evidence](https://www.figma.com/board/m6fqG2Juae0zNMnxRiHDSQ/UniPlan---UX-Research-and-Documentation) · [Design system and handoff](https://www.figma.com/design/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=30-308)
+
+---
+
+# Backup — add a deadline without a live connection
+
+| 1. Home | 2. Add task | 3. Example filled | 4. Saved |
+|---|---|---|---|
+| ![Home](https://raw.githubusercontent.com/Y8AJ2Tproject/UX-UI-Design/main/presentation/01-01/assets/home.svg) | ![Add task](https://raw.githubusercontent.com/Y8AJ2Tproject/UX-UI-Design/main/presentation/01-01/assets/add.svg) | ![Filled form](https://raw.githubusercontent.com/Y8AJ2Tproject/UX-UI-Design/main/presentation/01-01/assets/filled.svg) | ![Saved dashboard](https://raw.githubusercontent.com/Y8AJ2Tproject/UX-UI-Design/main/presentation/01-01/assets/saved.svg) |
+
+Actual Figma screenshots captured from the four prototype frames. Highlight: Save leads to four tasks; original three remain.
