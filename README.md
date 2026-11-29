@@ -26,8 +26,9 @@ UniPlan is a mobile-first Figma prototype for organizing academic deadlines and 
 - [Functional specification](project/docs/functional-specification.md)
 - [Decision log](project/docs/decision-log.md)
 - [Usability evaluation protocol](project/docs/usability-test.md)
-- [Presentation](presentation/presentation.md)
+- [Presentation source](presentation/presentation.md)
+- [Open presentation in PowerMD](https://powermd.atom-forge.eu/play?src=https%3A%2F%2Fgithub.com%2FY8AJ2Tproject%2FUX-UI-Design%2Fblob%2Fmain%2Fpresentation%2Fpresentation.md)
 - [Handout](presentation/handout.md)
 
 ## Status
-Design artifacts and documentation are available. Participant outcomes, annotated competitor screenshots, final prototype corrections and detailed submission rubric verification remain open. The prototype is not a deployed application.
+As of 29 November 2026: HW01–HW10 documentation is available. Three annotated competitor screenshots are organized in HW03 FigJam. Three qualitative research descriptions were confirmed by the author; the designer card-sort pilot matched 7/10 categories, and the revised ten-screen prototype passed 8/8 guided author checks. Independent participant testing, quantitative metrics, accessibility verification and exact course rubric compliance remain open. The prototype is not a deployed application and does not persist task data.
