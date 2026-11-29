@@ -23,7 +23,7 @@ Participant identifiers are anonymized for the public repository. The willingnes
 Source: course Chapter 2 homework (2.5.pdf, pp. 1–2).
 
 ### Research plan (retrospective; original protocol not retained)
-Decision: prioritize central overview, urgency cues and low-effort entry. Target: students managing several courses. Proposed method: short interviews/walkthroughs. Neutral prompts for a follow-up: Tell me about the last deadline you received. How did you record it? How did you choose what to work on next? When did your method fail? These prompts are proposed, not claimed as the exact questions previously asked. Data handling plan: voluntary informed consent, anonymized notes, no sensitive identifiers, no recording without permission; original consent and retention details are not documented.
+Decision: prioritize central overview, urgency cues and low-effort entry. Target: students managing several courses. Proposed method: short interviews/walkthroughs. Neutral prompts for a follow-up: Tell me about the last deadline you received. How did you record it? How did you choose what to work on next? When did your method fail? These prompts are proposed, not claimed as the exact questions previously asked. Data handling plan: voluntary informed consent, anonymized notes, no sensitive identifiers, no recording without permission; author confirms consent to participate and use anonymized notes; original wording and retention details are not documented.
 
 ### Affinity evidence and insights
 | Reported paraphrase (not verbatim quote) | Interpretation (hypothesis) | Design consequence |
@@ -48,4 +48,7 @@ Situation: student managing several courses. Goal: identify urgent work and subm
 End: select the next assignment. Feelings are hypotheses rather than reported emotions. Later prototype evaluation: 3/3 participants identified highest priority within ten seconds, but real manual-entry willingness is still unvalidated.
 
 ### Outstanding evidence
-Original interview dates, exact prompts, consent and raw notes were not supplied. Obtain genuine notes or conduct a consented short follow-up before claiming full compliance with the raw-note requirement. Instructor viewing access remains to be checked.
+Original interview dates, exact prompts, original consent wording and raw notes were not supplied. Obtain genuine notes or conduct a consented short follow-up before claiming full compliance with the raw-note requirement. Instructor viewing access remains to be checked.
+
+## Author confirmation — 29 November 2026
+The author confirms that the three research participants were university students and agreed to participate and allow anonymized notes. This is retrospective author testimony, not a signed consent record. Original dates, prompts and raw notes remain unavailable.
