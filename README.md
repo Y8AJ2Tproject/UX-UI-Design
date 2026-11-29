@@ -1,3 +1,8 @@
+---
+name: "Al-Jarmoozi Ahmed"
+neptun: Y8AJ2T
+---
+
 # UniPlan — Student Deadline Manager
 
 University of Pécs | UX/UI Design semester project
@@ -26,9 +31,9 @@ UniPlan is a mobile-first Figma prototype for organizing academic deadlines and 
 - [Functional specification](project/docs/functional-specification.md)
 - [Decision log](project/docs/decision-log.md)
 - [Usability evaluation protocol](project/docs/usability-test.md)
-- [Presentation source](presentation/presentation.md)
-- [Open presentation in PowerMD](https://powermd.atom-forge.eu/play?src=https%3A%2F%2Fgithub.com%2FY8AJ2Tproject%2FUX-UI-Design%2Fblob%2Fmain%2Fpresentation%2Fpresentation.md)
-- [Handout](presentation/handout.md)
+- [Presentation source](presentation/01-01/presentation.md)
+- [Open presentation in PowerMD](https://powermd.atom-forge.eu/play?src=https%3A%2F%2Fgithub.com%2FY8AJ2Tproject%2FUX-UI-Design%2Fblob%2Fmain%2Fpresentation%2F01-01%2Fpresentation.md)
+- [Handout](presentation/01-01/handout.md)
 
 ## Status
-As of 29 November 2026: HW01–HW10 documentation is available. Three annotated competitor screenshots are organized in HW03 FigJam. Three qualitative research descriptions were confirmed by the author; the designer card-sort pilot matched 7/10 categories, and the revised ten-screen prototype passed 8/8 guided author checks. Three participant tests reported by the author yielded 12/12 successful tasks; 3/3 met the priority target. Broader validation, accessibility verification and exact course rubric compliance remain open. The prototype is not a deployed application and does not persist task data.
+As of 29 November 2026: HW01–HW10 documentation is available. Three annotated competitor screenshots are organized in HW03 FigJam. Three qualitative research descriptions were confirmed by the author; the designer card-sort pilot matched 7/10 categories, and the revised ten-screen prototype passed 8/8 guided author checks. Three participant tests reported by the author yielded 12/12 successful tasks; 3/3 met the priority target. All ten homework audits were performed; remaining evidence and verification limitations are recorded in the homework files. Independent card sort: 10/30 matches; three student participants completed 12/12 tasks without guidance. Formal instructor sharing and GitHub Projects board setup remain pending. The prototype is not a deployed application and does not persist task data.
