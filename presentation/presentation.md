@@ -26,7 +26,9 @@ Research questions:
 - What makes urgent work difficult to identify?
 - How much effort is acceptable when adding a task?
 
-Design hypotheses: central overview, clear priorities, quick entry.
+Author-confirmed qualitative summaries: scattered deadlines, forgotten notes, unclear urgency.
+
+Design response: central overview, clear priorities, quick entry. Manual-entry willingness remains untested.
 
 [Research board and user journey](https://www.figma.com/board/m6fqG2Juae0zNMnxRiHDSQ/UniPlan---UX-Research-and-Documentation)
 
@@ -38,7 +40,7 @@ Design hypotheses: central overview, clear priorities, quick entry.
 | --- | --- | --- |
 | Weekly overview | Month view | Active tasks |
 | Urgent deadlines | Selected day | Completed tasks |
-| Add task | Date-specific tasks | Priorities |
+| Add task | Date-specific tasks and Add task | Priority filter (concept) |
 
 **Main flow:** Home → Add task → Enter details → Save → View task.
 
@@ -50,7 +52,7 @@ Manual entry is in scope; automatic university integrations are not.
 
 | Low-fidelity | High-fidelity |
 | --- | --- |
-| Six grayscale wireframes | Nine interactive screen states |
+| Six grayscale wireframes | Ten interactive screen states |
 | Layout and hierarchy | Color, typography and feedback |
 | Navigation structure | Reusable UI components |
 
@@ -62,8 +64,8 @@ Manual entry is in scope; automatic university integrations are not.
 
 1. Identify the highest-priority deadline.
 2. Add the example Networking lab task.
-3. Open a task and mark it completed.
-4. Navigate to the calendar.
+3. Restart Demo, then open UX/UI Project and mark it completed.
+4. Restart the prototype, then open Calendar and its Add Task shortcut.
 
 **[Launch UniPlan prototype](https://www.figma.com/proto/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=20-75&starting-point-node-id=20%3A75)**
 
@@ -75,10 +77,11 @@ The prototype uses predefined interaction states rather than a live database.
 
 - Target: at least 80% identify the highest priority within 10 seconds.
 - Evaluation tasks cover priority, creation, completion and calendar navigation.
-- Designer walkthrough: readable interface and smooth overall navigation.
-- Participant timings and task outcomes have not been verified.
+- Designer card sort: 7/10 category matches (one author).
+- Revised prototype: 8/8 guided author checks passed.
+- Independent participant metrics and 80% target remain untested.
 
-**Design review:** improve priority selection, deadline indicators and state consistency.
+**Implemented:** preserve four tasks after Save; empty initial Completed view; Calendar Add Task shortcut; disabled blank Save; explicit restart.
 
 ---
 
@@ -99,6 +102,6 @@ UniPlan demonstrates a focused approach to student deadline management.
 
 **What we learned:** visual simplicity must be supported by clear navigation and feedback.
 
-**Next steps:** validate with students, refine interaction states and implement persistent task data.
+**Next steps:** independent student testing, priority filters, accessibility verification and persistent task data.
 
 Thank you — questions?
