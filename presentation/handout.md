@@ -1,5 +1,9 @@
 # UniPlan — HW10 handout and speaker notes
 
+**Presenter:** Al-Jarmoozi Ahmed  
+**Topic:** HW10 — Project presentation  
+**Presentation:** [PowerMD source](presentation.md)
+
 Main claim: A focused dashboard with written priority cues helps students identify urgent assignments quickly in the tested prototype.
 
 ## Rehearsal plan (planned, not timed)
