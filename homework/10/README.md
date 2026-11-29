@@ -1,3 +1,8 @@
+---
+week: 10
+neptun: Y8AJ2T
+---
+
 # HW10 — Project presentation and portfolio
 
 Official requirements: Chapter 10 project presentation and Figma presentation exercise. Evidence-led problem → research → decision → prototype → test → iteration → next step. Eight main slides plus backup; planned 7 min 30 s, 90 s demo. 
