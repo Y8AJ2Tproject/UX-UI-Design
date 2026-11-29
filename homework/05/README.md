@@ -43,3 +43,45 @@ Author-reported placements from three independent participants; no qualitative f
 | Select a date | Calendar | Calendar | Calendar | Calendar |
 
 Agreement with proposed primary category: P01 4/10, P02 3/10, P03 3/10; overall 10/30 (33.3%), below the 80% target. Seven of ten features had unanimous participant choices. Three unanimous choices matched the proposal (month view, selected-date deadlines, select a date). The designer pilot (70%) is separate. Retain three navigation tabs but provide cross-category access: Calendar Add Task already implemented; retain Home active preview, consider Calendar completion history and weekly view, Home priority filters, and clearer upcoming/urgent access in Tasks. Proposed enhancements are not claimed as implemented or validated. No post-change independent retest recorded.
+
+## Official HW05 compliance supplement — 29 November 2026
+Source: Chapter 5 homework, Information architecture and user flow (5.5.pdf, p. 2).
+
+### Ranked content inventory
+1. Essential: task title, due date, written priority, active/completed status; identify next assignment.
+2. Essential: upcoming task list, weekly count, details and completion after finishing work.
+3. Essential for maintaining list: Add Task, title/date fields, priority selection, Save and Cancel.
+4. Secondary: month calendar, selected-day deadlines, active/completed lists.
+5. Deferred: working priority filters, reminders, categories and synchronization. Ranking is a design judgment aligned with HW04.
+
+### Sitemap and screen inventory
+| Screen | Supported function / intended behavior |
+|---|---|
+| Home | Weekly count, upcoming cards, written priority, Add Task, details |
+| Add Task | Title, date, priority, notes, Save/Cancel |
+| Task Details | Inspect deadline and priority; complete only after finishing |
+| Calendar | Month view, selected-day list, Add Task shortcut |
+| All Tasks | Active list and conceptual priority filter |
+| Completed Tasks | Finished items and initial empty state |
+
+Home, Calendar and Tasks are sibling navigation destinations. Add Task is reachable from Home and Calendar; task details from other tabs are intended routes, not all wired in the scripted prototype. All six listed screens were selected for HW06 low-fidelity wireframes. High-fidelity examples use predefined states.
+
+### Main user flow (goal-first)
+```mermaid
+flowchart TD
+  G[Goal: choose next assignment] --> H[Open Home and scan deadlines]
+  H --> A{Any active tasks?}
+  A -- No --> E[Empty list: offer Add Task]
+  A -- Yes --> D[Compare written priority and due date]
+  D --> V{Date information valid?}
+  V -- No --> X[Flag missing or invalid date; correct details]
+  V -- Yes --> P{Clear highest priority?}
+  P -- No --> T[Compare due dates and inspect details]
+  P -- Yes --> N[Identify next assignment]
+  T --> N
+  N --> F[Choose assignment; complete only after finishing]
+```
+Three exceptional states: empty active list, ambiguous/tied priority, missing or invalid date. Empty-list guidance and date correction are intended design rules; not all branches are implemented or tested. Ties should be resolved by comparing dates/details rather than treating color alone as decisive. The main flow begins with the user's goal, not the opening screen.
+
+### Label check lessons
+The three-person closed card sort (30 placements) is documented above. Calendar grouping unanimous for month view, date selection and selected-day deadlines; Add Task also unanimously expected there and now has a shortcut. Upcoming deadlines unanimously expected in Tasks, priority filters in Home, weekly overview in Calendar. Preserve tabs while offering cross-category access. Next: goal-based findability retest. Target agreement 80% not met (10/30); no new participant feedback or retest was collected. 
