@@ -77,7 +77,8 @@ The prototype uses predefined interaction states rather than a live database.
 
 - Target: at least 80% identify the highest priority within 10 seconds.
 - Evaluation tasks cover priority, creation, completion and calendar navigation.
-- Designer card sort: 7/10 category matches (one author).
+- Independent card sort: 10/30 category matches (3 participants); 80% target not met.
+- 7/10 features had unanimous choices; retain tabs, improve cross-category access.
 - Revised prototype: 8/8 guided author checks passed.
 - Three participants: 12/12 successful tasks (author-reported).
 - 3/3 recognized priority in 3–4 seconds; 80% target met in sample.
@@ -89,9 +90,9 @@ The prototype uses predefined interaction states rather than a live database.
 
 # 07 — Mini design system
 
-- Inter typography and consistent spacing.
+- Inter typography: 16 reusable text styles; responsive 320/393/768 px examples.
 - Written priority labels supported by color.
-- Reusable task cards, buttons, fields and navigation.
+- Two component sets with seven variants; reusable buttons and fields.
 - Semantic design variables and developer handoff.
 
 [Explore the design system](https://www.figma.com/design/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=30-308)
