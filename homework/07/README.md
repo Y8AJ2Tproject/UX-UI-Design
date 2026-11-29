@@ -20,4 +20,30 @@ The project author reported passing all eight predefined checks:
 7. Active Tasks after completion shows two remaining tasks.
 8. Calendar → Add Task opens the task creation flow after restarting.
 
-Result: 8/8 checks passed, as reported by the author. No elapsed times, error counts, help counts or ease ratings were collected. This is a guided functional walkthrough by one designer, not independent usability validation. The 80% priority-identification target remains untested. Persistent application data and arbitrary cross-flow state combinations are outside the demonstrated prototype scope.
+Result: 8/8 checks passed, as reported by the author. No elapsed times, error counts, help counts or ease ratings were collected. This is a guided functional walkthrough by one designer, not independent usability validation. This designer walkthrough did not test the 80% priority-identification target; later participant timings are documented in HW08. Persistent application data and arbitrary cross-flow state combinations are outside the demonstrated prototype scope.
+
+## Official HW07 compliance supplement — 29 November 2026
+Source: Chapter 7 homework, Clickable prototype and first feedback (7.5.pdf, p. 2).
+
+### Start, success and exceptional state
+- [Start — Home](https://www.figma.com/proto/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=20-75&starting-point-node-id=20%3A75): three upcoming assignments with written priority labels and dates. Main task: identify the next assignment; success is recognizing UX/UI Project as highest priority. The task-detail view is a supporting inspection route.
+- Creation success: saved dashboard displays four tasks; completion success: completed task appears in Completed and leaves Active. These are separate scripted demonstrations.
+- [Exceptional state — initial empty Completed list](https://www.figma.com/design/gPV8VJq1AvCVxcPyPp7Xyx/UniPlan?node-id=42-277): Home → Tasks → Completed before completing a task. Reachability was reported in the earlier author walkthrough; the frame still exists structurally. Blank Save is also disabled. No fresh runtime test performed for this supplement.
+
+### Informal trial scenario and neutral task
+Scenario: You are a student with several academic assignments and limited time to decide what to work on next. Task: Find the assignment that needs your attention first and tell the moderator its name. Success: identify the highest-priority assignment within ten seconds without help. Suggested moderation: do not reveal which tab, control or label to use; observe behavior and hesitation. This is a retrospective neutral task formulation, not a verbatim record of the original instructions.
+
+### Three concrete behavioral results (later participant evaluation)
+| Participant | Reported behavior/outcome | Interpretation |
+|---|---|---|
+| P01 | Identified highest priority in 3 s | Priority cues were quickly interpretable in this trial |
+| P02 | Identified highest priority in 4 s | Main task was completed within target time |
+| P03 | Identified highest priority in 3 s | Main task was completed within target time |
+
+Source: author-reported HW08 participant outcomes, not a separate earlier informal test. Feedback paraphrases (not verbatim quotes): P01 found it easy and noted focus may matter; P02 described smooth navigation; P03 liked the appearance and comfort. No direct observation notes about hesitation, original wording, or assistance counts were supplied. Do not claim unassisted performance or invent quotes. See [HW08](../08/README.md).
+
+### Reflection (draft for author to confirm)
+Surprising: all three participants identified priority in 3–4 seconds, while independent card sorting showed substantial disagreement with the proposed categories (10/30 matches). Useful: successful task timings suggest the scripted main screen is understandable, while the card sort reveals discoverability risks beyond that screen. Change: retain written priority labels and test neutral first-use navigation, real task-entry effort and cross-category access. A separate informal trial is not independently documented; confirm whether the existing trials were conducted without verbal guidance, or run one short neutral trial and retain three genuine behavioral notes.
+
+### Limitations
+Predefined fields and states, no real typing or persistent storage, only selected example interactions, no live priority filtering, reset between scripted flows. HW06 decision-confirmation wireframe and other exceptional branches are proposals, not additional wired HW07 screens. Participant timing evidence predates later visual changes. Instructor sharing and post-change visual/runtime verification remain pending.
