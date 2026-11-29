@@ -1,24 +1,3 @@
----
-marp: true
-theme: default
-paginate: true
-size: 16:9
-style: |
-  section {
-    font-family: Arial, sans-serif;
-    background: #F5F7FB;
-    color: #172033;
-    padding: 58px 72px;
-    font-size: 30px;
-  }
-  h1 { color: #3458A8; font-size: 48px; }
-  h2 { color: #3458A8; }
-  a { color: #3458A8; }
-  table { font-size: 24px; }
-  li { margin-bottom: 12px; }
----
-
-<!-- _class: lead -->
 # UniPlan
 ## Student Deadline Manager
 
