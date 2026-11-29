@@ -25,3 +25,7 @@ Remaining: cross-flow persistence, broader usability tests, Home completion shor
 ## Participant evaluation follow-up
 
 Author-reported results: 12/12 tasks successful across three participants; all three recognized priority within ten seconds. Creation was slowest (median 12 s). Retain the tested design; explore real-entry effort later. Small sample and scripted prototype constrain conclusions.
+
+## Accessibility iteration
+
+Palette audit found secondary text at 4.44:1 on app background and essential border color at 1.49:1 on white. Changed shared secondary text to #526278 (5.80:1 on app background), border to #78889E (3.61:1 on white; 3.37:1 on app background), and bound 24 formerly unbound text layers. Existing prototype interaction structure retained. These are calculated palette ratios, not full accessibility certification; visual/runtime recheck pending. See [HW03 audit](https://github.com/Y8AJ2Tproject/UX-UI-Design/blob/main/homework/03/README.md).
