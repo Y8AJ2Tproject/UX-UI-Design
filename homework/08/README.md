@@ -33,7 +33,7 @@ Source: project author supplied anonymized results for three participants using 
 | T3 Complete UX/UI Project | 6 | 7 | 7 | 6.67 | 7 | 3/3 |
 | T4 Find 30 Nov deadline | 5 | 5 | 4 | 4.67 | 5 | 3/3 |
 
-Overall: 12/12 successful; mean 6.67 s. Priority target: 3/3 (100%) within 10 s, meeting the timing portion of the 80% target in this sample; assistance was not recorded.
+Overall: 12/12 successful; mean 6.67 s. Priority target: 3/3 (100%) within 10 s, meeting the 80% target in this sample (author subsequently confirmed no guidance).
 
 Feedback (paraphrased): P01 found it easy and noted performance may depend on focus; P02 described smooth navigation; P03 liked the appearance and comfortable interface.
 
@@ -52,7 +52,7 @@ Learning goals: determine whether students can identify urgent assignments quick
 
 ### Proposed verbal briefing (not historical evidence)
 We are evaluating the interface, not you. Participation is voluntary; you may stop at any time. With your permission I will record anonymized outcomes, timings and comments for this course project. No audio or video recording without separate permission. You can decline or ask for your notes to be removed before submission. Do you agree to participate and allow anonymized notes to be used?
-Original consent and briefing are not documented. The text above is a proposed template, not a claim it was used.
+The author subsequently confirmed participants were told the application, not the participants, was being tested. Exact briefing wording and consent to use usability-test notes remain unconfirmed; the text above is a proposed template.
 
 ### Findings ranked by severity
 | Finding / task | Evidence | Consequence | Assumed cause | Severity | Improvement direction |
@@ -72,3 +72,6 @@ No critical or serious participant failure was reported. Feedback is paraphrased
 - Dark mode written proposal: background #172033, surface #243247, text #FFFFFF, secondary #CBD5E1, primary action #AFC6FF with dark text #172033. Recheck status colors, focus and borders before implementation. Mode availability not confirmed; no actual dark mode or tested switch claimed. Course permits written description if modes unavailable.
 
 Updated guideline swatches and research board structurally verified; visual verification and instructor access remain pending.
+
+## Author confirmation — 29 November 2026
+The author confirms the three usability participants were university students, completed the tasks without guidance, and were told the application rather than the participants was being tested. Thus all 12 reported outcomes were unassisted and 3/3 met the ten-second priority criterion in this small sample. This is retrospective author testimony; original detailed observation notes, verbatim quotes, error counts, ease ratings and exact briefing wording remain unavailable. Consent to anonymized notes was explicitly confirmed for the research participants; separate usability-test consent was not explicitly confirmed.
