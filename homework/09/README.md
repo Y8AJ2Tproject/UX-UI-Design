@@ -22,3 +22,7 @@ The revised ten-screen prototype passed 8/8 guided functional checks reported by
 Deferred: Home completed-task shortcut, weekly Calendar view, live priority filter, persistent cross-flow state and accessibility verification. Retain the three navigation categories and avoid scope expansion before submission.
 
 [Evaluation board](https://www.figma.com/board/m6fqG2Juae0zNMnxRiHDSQ/UniPlan---UX-Research-and-Documentation?node-id=17-99)
+
+## Accessibility iteration
+
+Palette audit found secondary text at 4.44:1 on app background and essential border color at 1.49:1 on white. Changed shared secondary text to #526278 (5.80:1 on app background), border to #78889E (3.61:1 on white; 3.37:1 on app background), and bound 24 formerly unbound text layers. Existing prototype interaction structure retained. These are calculated palette ratios, not full accessibility certification; visual/runtime recheck pending. See [HW03 audit](https://github.com/Y8AJ2Tproject/UX-UI-Design/blob/main/homework/03/README.md).
