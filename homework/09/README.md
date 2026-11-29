@@ -1,3 +1,8 @@
+---
+week: 9
+neptun: Y8AJ2T
+---
+
 # HW09 — Iteration and validation
 
 Design decisions: text plus color for priorities; three primary navigation destinations; save/completion feedback; shared components and semantic tokens. Design system contains reusable cards, buttons, fields, navigation and color/radius variables. Trade-off: simple manual entry versus automatic synchronization. Developer handoff: task fields id, title, dueDate, priority, notes, completed; validate required fields; persist state and synchronize views. Formative iteration is documented below; small-sample participant results are now recorded.
